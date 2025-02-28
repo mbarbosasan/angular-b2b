@@ -1,0 +1,8 @@
+<div *ngIf="post !== null; else elseComponent">
+  <h2>{{post.title}}</h2>
+  <p>{{post.body}}</p>
+  <button type="button" (click)="deletarPost(post)">Deletar Post</button>
+</div>
+<ng-template #elseComponent>
+  <p>Post é nulo</p>
+</ng-template>

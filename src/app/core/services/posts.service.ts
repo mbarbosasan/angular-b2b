@@ -1,0 +1,20 @@
+import { HttpClient } from '@angular/common/http';
+import { inject, Injectable } from '@angular/core';
+import { environment } from 'src/environments/environment.development';
+import { Post } from '../model/Post';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class PostsService {
+  httpClient = inject(HttpClient);
+
+
+  buscarPosts() {
+    return this.httpClient.get<Post[]>(`${environment.URL_API}/posts`)
+  }
+
+  deletarPost(id: number) {
+    return this.httpClient.delete<void>(`${environment.URL_API}/posts/${id}`)
+  }
+}

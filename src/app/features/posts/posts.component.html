@@ -1,0 +1,5 @@
+
+  <li *ngFor="let post of posts$ | async" >
+    <app-post [post]="post" (onDeletarPost)="deletarPost($event)"></app-post>
+  </li>
+  
