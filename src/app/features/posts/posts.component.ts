@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
-import { BehaviorSubject, map, Observable, switchMap } from 'rxjs';
+import { ConfirmationService } from 'primeng/api';
+import { BehaviorSubject, Observable, map, switchMap } from 'rxjs';
 import { Post } from 'src/app/core/model/Post';
 import { PostsService } from 'src/app/core/services/posts.service';
 
@@ -10,6 +11,7 @@ import { PostsService } from 'src/app/core/services/posts.service';
 })
 export class PostsComponent {
   postsService = inject(PostsService);
+  confirmationService = inject(ConfirmationService)
   atualizarLista$ = new BehaviorSubject<number | null>(null);
   posts$: Observable<Array<Post>> = this.atualizarLista$.pipe(
     switchMap((postId) => {
@@ -20,8 +22,8 @@ export class PostsComponent {
   ),
   ) 
 
+
   deletarPost($event: number) {
-    console.log($event);
     this.postsService.deletarPost($event).subscribe({
       next: () => {
         this.atualizarLista$.next($event)

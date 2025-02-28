@@ -8,6 +8,7 @@ import { Post } from '../model/Post';
 })
 export class PostsService {
   httpClient = inject(HttpClient);
+  title = 'teste';
 
 
   buscarPosts() {
@@ -16,5 +17,9 @@ export class PostsService {
 
   deletarPost(id: number) {
     return this.httpClient.delete<void>(`${environment.URL_API}/posts/${id}`)
+  }
+
+  modificarTitle() {
+    this.title = 'modifiquei';
   }
 }

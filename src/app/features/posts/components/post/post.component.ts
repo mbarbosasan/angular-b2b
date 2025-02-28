@@ -1,5 +1,7 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
+import { ConfirmationService } from 'primeng/api';
 import { Post } from 'src/app/core/model/Post';
+import { PostsService } from 'src/app/core/services/posts.service';
 
 @Component({
   selector: 'app-post',
@@ -7,11 +9,36 @@ import { Post } from 'src/app/core/model/Post';
   styleUrls: ['./post.component.css']
 })
 export class PostComponent {
-
+  postsService = inject(PostsService);
+  confirmationService = inject(ConfirmationService)
   @Input()
   post: Post | null = null;
   @Output()
   onDeletarPost: EventEmitter<number> = new EventEmitter();
+  isEdicao = false;
+  postSelecionado: Post | null = null;
+
+  toggleEdicao(post: Post) {
+    this.postSelecionado = post;
+    this.isEdicao = true;
+  }
+
+  confirmDeletarPost(post: Post) {
+    this.confirmationService.confirm({
+      message: 'Você tem certeza que quer deletar este post?',
+      header: 'Confirmação de exclusão',
+      acceptLabel: 'Sim, eu quero',
+      rejectLabel: 'Não, eu não quero',
+      acceptButtonStyleClass: 'p-button-success',
+      accept: () => {
+        this.deletarPost(post)
+      },
+      reject: () => {
+        console.log('rejecrt');
+      }
+    })
+  }
+
 
   deletarPost(post: Post) {
     this.onDeletarPost.emit(post.id);
