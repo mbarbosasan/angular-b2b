@@ -1,6 +1,9 @@
 
-<li *ngFor="let post of posts$ | async">
-  <app-post [post]="post" (onDeletarPost)="deletarPost($event)"></app-post>
-</li>
-
-
+<ul class="flex flex-col p-4 gap-2">
+  <p class="text-4xl font-extrabold mb-4 text-center">Posts</p>
+  @for (post of posts$ | async; track post) {
+    <li>
+      <app-post [post]="post" (onDeletarPost)="deletarPost($event)"></app-post>
+    </li>
+  }
+</ul>

@@ -1,19 +1,31 @@
-<div *ngIf="post !== null; else elseComponent">
-  <p class="text-2xl font-bold">{{post.title}}</p>
-  <p>{{post.body}}</p>
-  <div class="flex align-items-center gap-1">
-    <button pButton type="button" icon="pi pi-trash" (click)="confirmDeletarPost(post)" class="p-button-danger">Deletar
-      Post
-    </button>
-    <button pButton type="button" icon="pi pi-pencil" (click)="toggleEdicao(post)">Editar
-      Post
-    </button>
-  </div>
+@if (post !== null) {
+  <article class="flex flex-col gap-2 p-2 border border-gray-300 rounded cursor-pointer">
+    <header class="flex justify-between items-center">
+      <h2 class="text-xl font-extrabold">{{post.title}}
+      </h2>
+      <p class="font-extralight text-sm">{{post.createdAt | date}}</p>
+    </header>
+    <p class="font-light">
+      {{post.body}}
+    </p>
+    <footer class="flex justify-between">
+      <p class="italic font-semibold">{{post.author}}</p>
+      <div class="flex gap-4">
+        <ng-container *ngTemplateOutlet="stats; context: { icon: 'pi pi-heart', text: post.likes }"></ng-container>
+        <ng-container *ngTemplateOutlet="stats; context: { icon: 'pi pi-eye', text: post.views }"></ng-container>
 
-</div>
-<ng-template #elseComponent>
+        <ng-template #stats let-icon="icon" let-text="text">
+          <div class="flex items-center gap-2">
+            <i [class]="icon"></i>
+            <span class="font-extralight">{{text}}</span>
+          </div>
+        </ng-template>
+      </div>
+    </footer>
+  </article>
+} @else {
   <p>Post é nulo</p>
-</ng-template>
+}
 <p-dialog header="Editar Post" [(visible)]="isEdicao" [modal]="true" (onHide)="postSelecionado = null">
   <app-editar-post [postSelecionado]="postSelecionado"></app-editar-post>
 </p-dialog>

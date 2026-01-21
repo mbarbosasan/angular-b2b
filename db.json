@@ -1,0 +1,192 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introdução ao Angular Signals",
+      "body": "Os Signals representam uma nova forma reativa de gerenciar estado no Angular. Eles oferecem uma maneira mais eficiente e intuitiva de trabalhar com dados reativos.",
+      "author": "Maria Silva",
+      "userId": 1,
+      "createdAt": "2026-01-15T10:30:00.000Z",
+      "likes": 42,
+      "views": 256
+    },
+    {
+      "id": 2,
+      "title": "Migrando de RxJS para Signals",
+      "body": "Neste post, vamos explorar estratégias para migrar aplicações Angular que usam RxJS para a nova API de Signals, mantendo a compatibilidade.",
+      "author": "João Santos",
+      "userId": 2,
+      "createdAt": "2026-01-16T14:20:00.000Z",
+      "likes": 38,
+      "views": 189
+    },
+    {
+      "id": 3,
+      "title": "Melhores práticas com TypeScript",
+      "body": "TypeScript é essencial para desenvolvimento Angular moderno. Vamos discutir patterns e práticas recomendadas para escrever código mais seguro e manutenível.",
+      "author": "Ana Costa",
+      "userId": 3,
+      "createdAt": "2026-01-17T09:15:00.000Z",
+      "likes": 65,
+      "views": 412
+    },
+    {
+      "id": 4,
+      "title": "Performance em aplicações Angular",
+      "body": "Otimizar performance é crucial. Aprenda técnicas de lazy loading, change detection strategies e outras otimizações importantes.",
+      "author": "Carlos Oliveira",
+      "userId": 4,
+      "createdAt": "2026-01-18T16:45:00.000Z",
+      "likes": 53,
+      "views": 324
+    },
+    {
+      "id": 5,
+      "title": "Testes unitários com Jest",
+      "body": "Jest é uma alternativa poderosa ao Jasmine/Karma. Veja como configurar e escrever testes mais rápidos e eficientes para seus componentes Angular.",
+      "author": "Patricia Lima",
+      "userId": 5,
+      "createdAt": "2026-01-19T11:30:00.000Z",
+      "likes": 47,
+      "views": 298
+    },
+    {
+      "id": 6,
+      "title": "Angular Standalone Components",
+      "body": "Os componentes standalone eliminam a necessidade de NgModules. Descubra como simplificar sua arquitetura Angular com essa nova abordagem.",
+      "author": "Roberto Ferreira",
+      "userId": 6,
+      "createdAt": "2026-01-20T08:00:00.000Z",
+      "likes": 71,
+      "views": 445
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "author": "Pedro Alves",
+      "email": "pedro@example.com",
+      "body": "Excelente introdução! Estou ansioso para começar a usar Signals nos meus projetos.",
+      "createdAt": "2026-01-15T11:45:00.000Z",
+      "likes": 5
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "author": "Julia Rodrigues",
+      "email": "julia@example.com",
+      "body": "Signals realmente facilitam muito o gerenciamento de estado. Parabéns pelo post!",
+      "createdAt": "2026-01-15T13:20:00.000Z",
+      "likes": 3
+    },
+    {
+      "id": 3,
+      "postId": 1,
+      "author": "Lucas Martins",
+      "email": "lucas@example.com",
+      "body": "Vocês tem algum exemplo prático de migração de um componente existente?",
+      "createdAt": "2026-01-15T15:10:00.000Z",
+      "likes": 8
+    },
+    {
+      "id": 4,
+      "postId": 2,
+      "author": "Fernanda Souza",
+      "email": "fernanda@example.com",
+      "body": "Muito útil! Estava procurando justamente por um guia de migração.",
+      "createdAt": "2026-01-16T15:30:00.000Z",
+      "likes": 4
+    },
+    {
+      "id": 5,
+      "postId": 2,
+      "author": "Ricardo Santos",
+      "email": "ricardo@example.com",
+      "body": "É possível usar Signals e RxJS juntos na mesma aplicação?",
+      "createdAt": "2026-01-16T17:00:00.000Z",
+      "likes": 6
+    },
+    {
+      "id": 6,
+      "postId": 3,
+      "author": "Camila Pereira",
+      "email": "camila@example.com",
+      "body": "TypeScript strict mode é realmente essencial. Ótimo artigo!",
+      "createdAt": "2026-01-17T10:30:00.000Z",
+      "likes": 7
+    },
+    {
+      "id": 7,
+      "postId": 3,
+      "author": "Bruno Costa",
+      "email": "bruno@example.com",
+      "body": "Vocês poderiam abordar generics em TypeScript num próximo post?",
+      "createdAt": "2026-01-17T12:15:00.000Z",
+      "likes": 12
+    },
+    {
+      "id": 8,
+      "postId": 4,
+      "author": "Marina Oliveira",
+      "email": "marina@example.com",
+      "body": "OnPush strategy mudou completamente a performance da minha aplicação!",
+      "createdAt": "2026-01-18T18:00:00.000Z",
+      "likes": 9
+    },
+    {
+      "id": 9,
+      "postId": 4,
+      "author": "Diego Silva",
+      "email": "diego@example.com",
+      "body": "Que ferramentas vocês recomendam para fazer profiling de performance?",
+      "createdAt": "2026-01-18T19:30:00.000Z",
+      "likes": 5
+    },
+    {
+      "id": 10,
+      "postId": 5,
+      "author": "Amanda Lima",
+      "email": "amanda@example.com",
+      "body": "Jest é muito mais rápido que Karma! Fiz a migração e não me arrependo.",
+      "createdAt": "2026-01-19T13:00:00.000Z",
+      "likes": 8
+    },
+    {
+      "id": 11,
+      "postId": 5,
+      "author": "Thiago Rocha",
+      "email": "thiago@example.com",
+      "body": "Como ficam os testes de integração com Jest?",
+      "createdAt": "2026-01-19T14:45:00.000Z",
+      "likes": 4
+    },
+    {
+      "id": 12,
+      "postId": 6,
+      "author": "Gabriela Fernandes",
+      "email": "gabriela@example.com",
+      "body": "Standalone components são o futuro do Angular! Código muito mais limpo.",
+      "createdAt": "2026-01-20T09:30:00.000Z",
+      "likes": 11
+    },
+    {
+      "id": 13,
+      "postId": 6,
+      "author": "Rafael Mendes",
+      "email": "rafael@example.com",
+      "body": "É recomendado migrar projetos legados para standalone ou manter NgModules?",
+      "createdAt": "2026-01-20T11:00:00.000Z",
+      "likes": 6
+    },
+    {
+      "id": 14,
+      "postId": 6,
+      "author": "Beatriz Gomes",
+      "email": "beatriz@example.com",
+      "body": "Excelente artigo! Vocês tem algum repositório de exemplo?",
+      "createdAt": "2026-01-20T13:15:00.000Z",
+      "likes": 3
+    }
+  ]
+}

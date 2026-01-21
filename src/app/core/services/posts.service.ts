@@ -19,7 +19,7 @@ export class PostsService {
     return this.httpClient.delete<void>(`${environment.URL_API}/posts/${id}`)
   }
 
-  modificarTitle() {
-    this.title = 'modifiquei';
+  buscarComentarios(postId: number) {
+    return this.httpClient.get<Comment[]>(`${environment.URL_API}/posts/${postId}/comments`)
   }
 }
