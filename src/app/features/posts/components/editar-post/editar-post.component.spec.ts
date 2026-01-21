@@ -8,8 +8,8 @@ describe('EditarPostComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ EditarPostComponent ]
-    })
+    imports: [EditarPostComponent]
+})
     .compileComponents();
 
     fixture = TestBed.createComponent(EditarPostComponent);

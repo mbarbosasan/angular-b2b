@@ -4,8 +4,7 @@ import { Post } from 'src/app/core/model/Post';
 @Component({
     selector: 'app-editar-post',
     templateUrl: './editar-post.component.html',
-    styleUrls: ['./editar-post.component.css'],
-    standalone: false
+    styleUrls: ['./editar-post.component.css']
 })
 export class EditarPostComponent {
   @Input()

@@ -3,12 +3,14 @@ import { ConfirmationService } from 'primeng/api';
 import { BehaviorSubject, Observable, map, switchMap } from 'rxjs';
 import { Post } from 'src/app/core/model/Post';
 import { PostsService } from 'src/app/core/services/posts.service';
+import { PostComponent } from './components/post/post.component';
+import { AsyncPipe } from '@angular/common';
 
 @Component({
     selector: 'app-posts',
     templateUrl: './posts.component.html',
     styleUrls: ['./posts.component.css'],
-    standalone: false
+    imports: [PostComponent, AsyncPipe]
 })
 export class PostsComponent {
   postsService = inject(PostsService);
