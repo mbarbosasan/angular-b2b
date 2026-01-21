@@ -1,6 +1,8 @@
 
-<li *ngFor="let post of posts$ | async">
-  <app-post [post]="post" (onDeletarPost)="deletarPost($event)"></app-post>
-</li>
+@for (post of posts$ | async; track post) {
+  <li>
+    <app-post [post]="post" (onDeletarPost)="deletarPost($event)"></app-post>
+  </li>
+}
 
 
