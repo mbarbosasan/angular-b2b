@@ -69,10 +69,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "angular-b2b:build:production"
+              "buildTarget": "angular-b2b:build:production"
             },
             "development": {
-              "browserTarget": "angular-b2b:build:development"
+              "buildTarget": "angular-b2b:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -80,7 +80,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "angular-b2b:build"
+            "buildTarget": "angular-b2b:build"
           }
         },
         "test": {
