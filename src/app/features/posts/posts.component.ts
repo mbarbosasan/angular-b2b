@@ -5,9 +5,10 @@ import { Post } from 'src/app/core/model/Post';
 import { PostsService } from 'src/app/core/services/posts.service';
 
 @Component({
-  selector: 'app-posts',
-  templateUrl: './posts.component.html',
-  styleUrls: ['./posts.component.css']
+    selector: 'app-posts',
+    templateUrl: './posts.component.html',
+    styleUrls: ['./posts.component.css'],
+    standalone: false
 })
 export class PostsComponent {
   postsService = inject(PostsService);
