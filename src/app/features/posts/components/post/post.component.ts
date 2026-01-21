@@ -1,17 +1,18 @@
+import { DatePipe, NgTemplateOutlet } from '@angular/common';
 import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
 import { ConfirmationService } from 'primeng/api';
-import { Post } from 'src/app/core/model/Post';
-import { PostsService } from 'src/app/core/services/posts.service';
 import { Bind } from 'primeng/bind';
 import { ButtonDirective } from 'primeng/button';
 import { Dialog } from 'primeng/dialog';
+import { Post } from 'src/app/core/model/Post';
+import { PostsService } from 'src/app/core/services/posts.service';
 import { EditarPostComponent } from '../editar-post/editar-post.component';
 
 @Component({
     selector: 'app-post',
     templateUrl: './post.component.html',
     styleUrls: ['./post.component.css'],
-    imports: [Bind, ButtonDirective, Dialog, EditarPostComponent]
+    imports: [Bind, ButtonDirective, Dialog, EditarPostComponent, NgTemplateOutlet, DatePipe]
 })
 export class PostComponent {
   postsService = inject(PostsService);
